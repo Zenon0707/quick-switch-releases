@@ -2,6 +2,10 @@
 
 Turn Camera Control into a customisable app launcher, with Camera always one tap away.
 
+**[Download Quick Switch — RC1AltS (.ipa)](https://github.com/Zenon0707/quick-switch-releases/releases/download/RC1AltS/QuickSwitch-RC1AltS.ipa)** · [Release notes](https://github.com/Zenon0707/quick-switch-releases/releases/tag/RC1AltS)
+
+Unsigned release candidate for AltStore Classic.
+
 - Shortcuts-inspired cards, custom colours and native drag-to-reorder on iOS 27.
 - Adaptive grid for folded and unfolded iPhone Duo.
 - App URL autocomplete and configurable Camera shortcut.
@@ -9,7 +13,7 @@ Turn Camera Control into a customisable app launcher, with Camera always one tap
 
 ## Install
 
-Download the unsigned IPA from the RC1AltS release and import it into AltStore Classic. Keep both extensions when signing. A free account needs three available App IDs and regular refreshes. Alternatively, build from Xcode:
+Download the IPA above and import it into AltStore Classic. Keep both extensions when signing. A free account needs three available App IDs and regular refreshes. Alternatively, build from Xcode:
 
 Requires an iPhone with Camera Control for hardware-button launching. Tested on iPhone Duo; other devices remain unverified.
 
@@ -35,5 +39,3 @@ MIT. See [LICENSE](LICENSE), [SNAPSWITCH_LICENSE](SNAPSWITCH_LICENSE) and [third
 - [SnapSwitch](https://github.com/kylewhirl/SnapSwitch) — original capture extension architecture.
 - [Feather](https://github.com/feathericons/feather) — legacy aperture artwork.
 - [AppURLs](https://github.com/bhagyas/app-urls) — community URL catalogue.
-
-Independent project; not affiliated with Apple.
