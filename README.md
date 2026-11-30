@@ -6,6 +6,12 @@ Turn Camera Control into a customisable app launcher, with Camera always one tap
 
 Unsigned release candidate for AltStore Classic.
 
+<p align="center">
+  <img src="screenshots/welcome.png" width="23%" alt="Quick Switch welcome screen" />
+  <img src="screenshots/launcher-folded.png" width="23%" alt="Quick Switch folded launcher" />
+  <img src="screenshots/launcher-unfolded.png" width="48%" alt="Quick Switch unfolded launcher" />
+</p>
+
 - Shortcuts-inspired cards, custom colours and native drag-to-reorder on iOS 27.
 - Adaptive grid for folded and unfolded iPhone Duo.
 - App URL autocomplete and configurable Camera shortcut.
