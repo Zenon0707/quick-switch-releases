@@ -32,6 +32,10 @@ The Camera button uses the undocumented LaunchServices API to open Apple's Camer
 
 This is a sideloaded release candidate, not an App Store build. Private APIs may stop working after iOS updates. Hardware navigation is experimental and requires camera permission.
 
+## Development
+
+This project is primarily LLM-written.
+
 ## Licence
 
 MIT. See [LICENSE](LICENSE), [SNAPSWITCH_LICENSE](SNAPSWITCH_LICENSE) and [third-party notices](THIRD_PARTY_NOTICES.md).
