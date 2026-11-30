@@ -9,6 +9,8 @@ Turn Camera Control into a customisable app launcher, with Camera always one tap
 
 ## Install
 
+Download the unsigned IPA from the RC1AltS release and import it into AltStore Classic. Keep both extensions when signing. A free account needs three available App IDs and regular refreshes. Alternatively, build from Xcode:
+
 Requires an iPhone with Camera Control for hardware-button launching. Tested on iPhone Duo; other devices remain unverified.
 
 1. Open `CameraControlRouter.xcodeproj` in Xcode 27.2.
