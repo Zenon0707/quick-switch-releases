@@ -3,6 +3,12 @@
 Third-party material retains its original copyright and license. The project
 license does not replace the notices below.
 
+## SnapSwitch
+
+Portions of Quick Switch are derived from SnapSwitch by Kyle Worrall.
+The original MIT copyright and permission notice is preserved in
+[SNAPSWITCH_LICENSE](SNAPSWITCH_LICENSE).
+
 ## Feather aperture icon
 
 The aperture symbol in the former SnapSwitch asset below used the geometry of the Feather
