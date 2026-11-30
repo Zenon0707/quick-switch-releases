@@ -2,7 +2,7 @@
 
 Turn Camera Control into a customisable app launcher, with Camera always one tap away.
 
-**[Download Quick Switch — RC1AltS (.ipa)](https://github.com/Zenon0707/quick-switch-releases/releases/download/RC1AltS/QuickSwitch-RC1AltS.ipa)** · [Release notes](https://github.com/Zenon0707/quick-switch-releases/releases/tag/RC1AltS)
+**[Download Quick Switch — V1.0.1 AltS (.ipa)](https://github.com/Zenon0707/quick-switch-releases/releases/download/V1.0.1AltS/QuickSwitch-V1.0.1AltS.ipa)** · [Release notes](https://github.com/Zenon0707/quick-switch-releases/releases/tag/V1.0.1AltS)
 
 Unsigned release candidate for AltStore Classic.
 
@@ -34,7 +34,7 @@ Tap + to add an app. Enter its name and URL, or choose a suggested URL. Hold a c
 
 Regular apps and personal Shortcuts open through URL schemes or web links. For a named Shortcut, use `shortcuts://run-shortcut?name=My%20Shortcut`. Known URLs are suggested locally; the community directory can refresh over Wi-Fi.
 
-The Camera button uses the undocumented LaunchServices API to open Apple's Camera directly. This worked on Duo; ordinary `camera://` URLs did not. A personal Shortcut containing **Open App → Camera** is available as a fallback, but may briefly foreground Shortcuts.
+The Camera button uses a typed Objective-C bridge to the undocumented LaunchServices API to open Apple's Camera directly. This worked on Duo; ordinary `camera://` URLs did not. A personal Shortcut containing **Open App → Camera** is available as a fallback, but may briefly foreground Shortcuts.
 
 This is a sideloaded release candidate, not an App Store build. Private APIs may stop working after iOS updates. Hardware navigation is experimental and requires camera permission.
 
