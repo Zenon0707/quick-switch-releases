@@ -1,0 +1,37 @@
+# Quick Switch
+
+Turn Camera Control into a customisable app launcher, with Camera always one tap away.
+
+- Shortcuts-inspired cards, custom colours and native drag-to-reorder on iOS 27.
+- Adaptive grid for folded and unfolded iPhone Duo.
+- App URL autocomplete and configurable Camera shortcut.
+- English and Norwegian Bokmål.
+
+## Install
+
+Requires an iPhone with Camera Control for hardware-button launching. Tested on iPhone Duo; other devices remain unverified.
+
+1. Open `CameraControlRouter.xcodeproj` in Xcode 27.2.
+2. Select your development team for the app and both extensions.
+3. Build and run on your iPhone. Enable Developer Mode if prompted.
+4. In Settings → Camera → Camera Control → Launch Camera, select Quick Switch.
+
+Tap + to add an app. Enter its name and URL, or choose a suggested URL. Hold a card to edit it. Unrecognised URLs are flagged but can still be saved.
+
+## App launching
+
+Regular apps and personal Shortcuts open through URL schemes or web links. For a named Shortcut, use `shortcuts://run-shortcut?name=My%20Shortcut`. Known URLs are suggested locally; the community directory can refresh over Wi-Fi.
+
+The Camera button uses the undocumented LaunchServices API to open Apple's Camera directly. This worked on Duo; ordinary `camera://` URLs did not. A personal Shortcut containing **Open App → Camera** is available as a fallback, but may briefly foreground Shortcuts.
+
+This is a sideloaded release candidate, not an App Store build. Private APIs may stop working after iOS updates. Hardware navigation is experimental and requires camera permission.
+
+## Licence
+
+MIT. See [LICENSE](LICENSE), [SNAPSWITCH_LICENSE](SNAPSWITCH_LICENSE) and [third-party notices](THIRD_PARTY_NOTICES.md).
+
+- [SnapSwitch](https://github.com/kylewhirl/SnapSwitch) — original capture extension architecture.
+- [Feather](https://github.com/feathericons/feather) — legacy aperture artwork.
+- [AppURLs](https://github.com/bhagyas/app-urls) — community URL catalogue.
+
+Independent project; not affiliated with Apple.

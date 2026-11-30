@@ -1,0 +1,1912 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "Shortcuts style": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Snarveistil"
+          }
+        }
+      }
+    },
+    "Card colour": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kortfarge"
+          }
+        }
+      }
+    },
+    "Follows iOS light and dark appearance. Classic keeps its own background, tile colours and wallpaper.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Følger lyst og mørkt utseende i iOS. Klassisk beholder sin egen bakgrunn, rutefarger og bakgrunnsbilde."
+          }
+        }
+      }
+    },
+    "Launcher style": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appvelgerstil"
+          }
+        }
+      }
+    },
+    "System": {
+      "shouldTranslate": false,
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "System"
+          }
+        }
+      }
+    },
+    "Classic": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Klassisk"
+          }
+        }
+      }
+    },
+    "Accent colour": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aksentfarge"
+          }
+        }
+      }
+    },
+    "Follows iOS light and dark appearance. Your custom background and tile colours are kept in Classic.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Følger lyst og mørkt utseende i iOS. Din tilpassede bakgrunn og rutefarger beholdes i Klassisk."
+          }
+        }
+      }
+    },
+    "Continue to the grid to add your first app.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fortsett til rutenettet for å legge til din første app."
+          }
+        }
+      }
+    },
+    "Tap a highlighted plus to choose where your first app will go.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trykk på et uthevet plusstegn for å velge hvor din første app skal plasseres."
+          }
+        }
+      }
+    },
+    "Give the app a name and URL, then tap Save to add it to your grid.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gi appen et navn og en URL, og trykk på Lagre for å legge den til i rutenettet."
+          }
+        }
+      }
+    },
+    "Your first app is ready": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Din første app er klar"
+          }
+        }
+      }
+    },
+    "Tap it to open, or touch and hold to edit or move it.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trykk for å åpne den, eller trykk og hold for å redigere eller flytte den."
+          }
+        }
+      }
+    },
+    "No empty app positions": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ingen ledige app-plasser"
+          }
+        }
+      }
+    },
+    "All nine positions are filled. Remove an app tile before adding another.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle ni plassene er fylt. Fjern en app-rute før du legger til en ny."
+          }
+        }
+      }
+    },
+    "Browse app URL schemes": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se URL-skjemaer for apper"
+          }
+        }
+      }
+    },
+    "Find an app URL in the directory, then enter it in Quick Switch.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finn en app-URL i katalogen, og skriv den inn i Quick Switch."
+          }
+        }
+      }
+    },
+    "Hi! Welcome to Quick Switch.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hei! Velkommen til Quick Switch."
+          }
+        }
+      }
+    },
+    "Your Camera Control shortcut to the apps you use most.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Din snarvei til appene du bruker mest med Kamerakontroll."
+          }
+        }
+      }
+    },
+    "Assign Camera Control": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tilordne Kamerakontroll"
+          }
+        }
+      }
+    },
+    "Then press Camera Control to open your launcher.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trykk deretter på Kamerakontroll for å åpne appoversikten."
+          }
+        }
+      }
+    },
+    "Add your first app": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Legg til din første app"
+          }
+        }
+      }
+    },
+    "Tap an empty plus in the grid, then give the tile a name and an app URL or web link.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trykk på et ledig plusstegn i rutenettet, og gi ruten et navn og en app-URL eller nettlenke."
+          }
+        }
+      }
+    },
+    "You can change its name, link and icon later.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Du kan endre navn, lenke og ikon senere."
+          }
+        }
+      }
+    },
+    "Ready when you are": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Klar når du er"
+          }
+        }
+      }
+    },
+    "Tap a tile to open its app.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trykk på en rute for å åpne appen."
+          }
+        }
+      }
+    },
+    "Touch and hold a tile to edit, remove or rearrange it.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trykk og hold på en rute for å redigere, fjerne eller flytte den."
+          }
+        }
+      }
+    },
+    "Camera Control opens Quick Switch; tap Open Camera to return to Camera.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kamerakontroll åpner Quick Switch. Trykk på Åpne kamera for å gå tilbake til Kamera."
+          }
+        }
+      }
+    },
+    "Choose an empty position": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Velg en tom plass"
+          }
+        }
+      }
+    },
+    "Choose app": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Velg app"
+          }
+        }
+      }
+    },
+    "Experimental": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eksperimentelt"
+          }
+        }
+      }
+    },
+    "Hardware navigation": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maskinvarenavigasjon"
+          }
+        }
+      }
+    },
+    "Uses the camera while the launcher is active to receive hardware controls. No photos or video are saved. Turn off if it affects stability.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bruker kameraet mens appstarteren er aktiv for å motta maskinvarekontroller. Ingen bilder eller videoer lagres. Slå av hvis det påvirker stabiliteten."
+          }
+        }
+      }
+    },
+    "Continue": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fortsett"
+          }
+        }
+      }
+    },
+    "Back": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tilbake"
+          }
+        }
+      }
+    },
+    "A quick launcher for Camera Control. Open Camera or choose an app from your tiles.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En rask appvelger for Kamerakontroll. Åpne Kamera eller velg en app fra rutene dine."
+          }
+        }
+      }
+    },
+    "App options": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appvalg"
+          }
+        }
+      }
+    },
+    "Enter a supported app URL or web link. The app may need to be installed, and URL formats vary by app.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skriv inn en støttet app-URL eller nettlenke. Appen må kanskje være installert, og URL-formatene varierer mellom apper."
+          }
+        }
+      }
+    },
+    "Unverified URL candidate": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ubekreftet URL-forslag"
+          }
+        }
+      }
+    },
+    "This is a guess based on the app name. Review or replace it before saving. Quick Switch will not open it automatically.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dette er et forslag basert på appnavnet. Kontroller eller bytt det før du lagrer. Quick Switch åpner det ikke automatisk."
+          }
+        }
+      }
+    },
+    "Get started": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kom i gang"
+          }
+        }
+      }
+    },
+    "In iOS Settings, open Camera → Camera Control and choose Quick Switch. Then press Camera Control to open it.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Åpne Kamera → Kamerakontroll i iOS-innstillingene, og velg Quick Switch. Trykk deretter på Kamerakontroll for å åpne appen."
+          }
+        }
+      }
+    },
+    "Show Quick Switch setup": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vis oppsettet for Quick Switch"
+          }
+        }
+      }
+    },
+    "Skip": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hopp over"
+          }
+        }
+      }
+    },
+    "Tap a plus to add an app. Enter its name and a supported app URL or web link.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trykk på et plusstegn for å legge til en app. Skriv inn navnet og en støttet app-URL eller nettlenke."
+          }
+        }
+      }
+    },
+    "Tap a tile to launch. Hold it to edit or rearrange.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trykk på en rute for å åpne appen. Hold inne for å redigere eller endre rekkefølgen."
+          }
+        }
+      }
+    },
+    "Welcome to Quick Switch": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Velkommen til Quick Switch"
+          }
+        }
+      }
+    },
+    "App tiles": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appfliser"
+          }
+        }
+      }
+    },
+    "Background colour": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bakgrunnsfarge"
+          }
+        }
+      }
+    },
+    "Camera Control setup": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konfigurer Kamerakontroll"
+          }
+        }
+      }
+    },
+    "Leave the URL blank to run the Quick Switch Camera Shortcut.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La URL-feltet stå tomt for å kjøre kamerasnarveien til Quick Switch."
+          }
+        }
+      }
+    },
+    "Moves this app tile one position toward the bottom right.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Flytter denne appflisen én plass mot nederst til høyre."
+          }
+        }
+      }
+    },
+    "Moves this app tile one position toward the top left.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Flytter denne appflisen én plass mot øverst til venstre."
+          }
+        }
+      }
+    },
+    "Open Settings, go to Camera → Camera Control, then select Quick Switch. Press Camera Control to open the launcher.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Åpne Innstillinger, gå til Kamera → Kamerakontroll, og velg Quick Switch. Trykk på Kamerakontroll for å åpne appoversikten."
+          }
+        }
+      }
+    },
+    "Opens Camera directly when this iOS version supports it.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Åpner Kamera direkte når denne iOS-versjonen støtter det."
+          }
+        }
+      }
+    },
+    "Runs a Shortcut or opens the URL below.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kjører en snarvei eller åpner URL-en nedenfor."
+          }
+        }
+      }
+    },
+    "Set up Camera Shortcut": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konfigurer kamerasnarvei"
+          }
+        }
+      }
+    },
+    "Tile background colour": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Flisens bakgrunnsfarge"
+          }
+        }
+      }
+    },
+    "Remove from Quick Switch": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fjern fra Quick Switch"
+          }
+        }
+      }
+    },
+    "Legacy roster": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidligere appliste"
+          }
+        }
+      }
+    },
+    "Edit Apps": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rediger apper"
+          }
+        }
+      }
+    },
+    "Edit app": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rediger app"
+          }
+        }
+      }
+    },
+    "Replace app": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bytt app"
+          }
+        }
+      }
+    },
+    "Rearrange apps": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Endre apprekkefølge"
+          }
+        }
+      }
+    },
+    "Edit primary button": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rediger hovedknappen"
+          }
+        }
+      }
+    },
+    "Cancel": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avbryt"
+          }
+        }
+      }
+    },
+    "Save": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lagre"
+          }
+        }
+      }
+    },
+    "App": {
+      "shouldTranslate": false,
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App"
+          }
+        }
+      }
+    },
+    "Music": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Musikk"
+          }
+        }
+      }
+    },
+    "Playlist": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spilleliste"
+          }
+        }
+      }
+    },
+    "Play": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spill av"
+          }
+        }
+      }
+    },
+    "Headphones": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hodetelefoner"
+          }
+        }
+      }
+    },
+    "Audio": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lyd"
+          }
+        }
+      }
+    },
+    "Audio waveform": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lydbølge"
+          }
+        }
+      }
+    },
+    "Camera outline": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kameraomriss"
+          }
+        }
+      }
+    },
+    "Aperture": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blenderåpning"
+          }
+        }
+      }
+    },
+    "X mark": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kryss"
+          }
+        }
+      }
+    },
+    "Magnifier": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Forstørrelsesglass"
+          }
+        }
+      }
+    },
+    "Bolt": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lyn"
+          }
+        }
+      }
+    },
+    "Community": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fellesskap"
+          }
+        }
+      }
+    },
+    "Messages": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meldinger"
+          }
+        }
+      }
+    },
+    "Phone": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Telefon"
+          }
+        }
+      }
+    },
+    "Camera": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kamera"
+          }
+        }
+      }
+    },
+    "Photo": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bilde"
+          }
+        }
+      }
+    },
+    "Photo library": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bildebibliotek"
+          }
+        }
+      }
+    },
+    "Map": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kart"
+          }
+        }
+      }
+    },
+    "Globe": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jordklode"
+          }
+        }
+      }
+    },
+    "Browser": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nettleser"
+          }
+        }
+      }
+    },
+    "Video": {
+      "shouldTranslate": false,
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Video"
+          }
+        }
+      }
+    },
+    "Games": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spill"
+          }
+        }
+      }
+    },
+    "Books": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bøker"
+          }
+        }
+      }
+    },
+    "Shopping": {
+      "shouldTranslate": false,
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shopping"
+          }
+        }
+      }
+    },
+    "Heart": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hjerte"
+          }
+        }
+      }
+    },
+    "Star": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stjerne"
+          }
+        }
+      }
+    },
+    "Shortcut": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Snarvei"
+          }
+        }
+      }
+    },
+    "Open iOS Settings": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Åpne iOS-innstillinger"
+          }
+        }
+      }
+    },
+    "Enter a URL to make this tile launch an app.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skriv inn en URL for å åpne en app fra denne flisen."
+          }
+        }
+      }
+    },
+    "Enter a URL with a scheme, such as https://.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skriv inn en URL med et skjema, for eksempel https://."
+          }
+        }
+      }
+    },
+    "Edit icon": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rediger ikon"
+          }
+        }
+      }
+    },
+    "No app tiles yet.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ingen appfliser ennå."
+          }
+        }
+      }
+    },
+    "%@ Edit the large button and select Shortcut or URL.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ Rediger den store knappen og velg Snarvei eller URL."
+          }
+        }
+      }
+    },
+    "Edit the large button and enter a valid URL.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rediger den store knappen og skriv inn en gyldig URL."
+          }
+        }
+      }
+    },
+    "No app could open this URL. Check the link in the button editor.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ingen app kunne åpne denne URL-en. Sjekk lenken når du redigerer knappen."
+          }
+        }
+      }
+    },
+    "Edit %@ and enter a valid URL.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rediger %@ og skriv inn en gyldig URL."
+          }
+        }
+      }
+    },
+    "iOS couldn't open %@. Edit the tile to check its URL.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS kunne ikke åpne %@. Rediger flisen for å sjekke URL-en."
+          }
+        }
+      }
+    },
+    "Direct Camera launch is unavailable on this iOS version.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Direkte åpning er utilgjengelig på denne iOS-versjonen."
+          }
+        }
+      }
+    },
+    "Direct Camera launch is unavailable.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Direkte åpning er utilgjengelig."
+          }
+        }
+      }
+    },
+    "iOS declined the app launch.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS avviste forespørselen om å åpne appen."
+          }
+        }
+      }
+    },
+    "Quick Switch settings": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quick Switch-innstillinger"
+          }
+        }
+      }
+    },
+    "iOS Settings": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS-innstillinger"
+          }
+        }
+      }
+    },
+    "Touch and hold to open Settings": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trykk og hold for å åpne Innstillinger"
+          }
+        }
+      }
+    },
+    "Open Camera": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Åpne kamera"
+          }
+        }
+      }
+    },
+    "Unable to open": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kunne ikke åpne"
+          }
+        }
+      }
+    },
+    "Configure": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konfigurer"
+          }
+        }
+      }
+    },
+    "Roster": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appliste"
+          }
+        }
+      }
+    },
+    "Customisation": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tilpasning"
+          }
+        }
+      }
+    },
+    "Appearance": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utseende"
+          }
+        }
+      }
+    },
+    "Background": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bakgrunn"
+          }
+        }
+      }
+    },
+    "Tile icon colour": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikonfarge"
+          }
+        }
+      }
+    },
+    "Tile button colour": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Knappfarge"
+          }
+        }
+      }
+    },
+    "Choose background photo": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Velg bakgrunnsbilde"
+          }
+        }
+      }
+    },
+    "Remove background photo": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fjern bakgrunnsbildet"
+          }
+        }
+      }
+    },
+    "Reset colours": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tilbakestill farger"
+          }
+        }
+      }
+    },
+    "Couldn't load that photo.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kunne ikke laste inn bildet."
+          }
+        }
+      }
+    },
+    "Large button": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stor knapp"
+          }
+        }
+      }
+    },
+    "Label (defaults to Open Camera)": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Navn (standard: Åpne kamera)"
+          }
+        }
+      }
+    },
+    "Method": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Metode"
+          }
+        }
+      }
+    },
+    "Direct Camera": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Åpne Kamera direkte"
+          }
+        }
+      }
+    },
+    "Shortcut or URL": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Snarvei eller URL"
+          }
+        }
+      }
+    },
+    "URL (optional)": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "URL (valgfritt)"
+          }
+        }
+      }
+    },
+    "Learn how to set up Camera…": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slik konfigurerer du kameraet …"
+          }
+        }
+      }
+    },
+    "Name": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Navn"
+          }
+        }
+      }
+    },
+    "URL scheme": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "URL-skjema"
+          }
+        }
+      }
+    },
+    "Icon": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikon"
+          }
+        }
+      }
+    },
+    "Move earlier": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Flytt opp"
+          }
+        }
+      }
+    },
+    "Move later": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Flytt ned"
+          }
+        }
+      }
+    },
+    "Remove app": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fjern app"
+          }
+        }
+      }
+    },
+    "Add app": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Legg til app"
+          }
+        }
+      }
+    },
+    "Add app to position %lld": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Legg til app på plass %lld"
+          }
+        }
+      }
+    },
+    "Empty": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tom"
+          }
+        }
+      }
+    },
+    "Empty position %lld of 9": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tom plass %lld av 9"
+          }
+        }
+      }
+    },
+    "Position %lld of 9": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plass %lld av 9"
+          }
+        }
+      }
+    },
+    "Optional Shortcut": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valgfri snarvei"
+          }
+        }
+      }
+    },
+    "Shortcut name": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Navn på snarveien"
+          }
+        }
+      }
+    },
+    "Add Shortcut tile": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Legg til snarvei"
+          }
+        }
+      }
+    },
+    "Done": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ferdig"
+          }
+        }
+      }
+    },
+    "Set up Camera": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konfigurer kamera"
+          }
+        }
+      }
+    },
+    "In Shortcuts, create a shortcut named Quick Switch Camera. Add the Open App action and choose Camera. Leave this URL field blank to use it, or enter your own URL.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opprett en snarvei med navnet Quick Switch Camera i Snarveier. Legg til handlingen Åpne app og velg Kamera. La URL-feltet stå tomt for å bruke snarveien, eller skriv inn din egen URL."
+          }
+        }
+      }
+    },
+    "Top Left": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Øverst til venstre"
+          }
+        }
+      }
+    },
+    "Top Centre": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Øverst i midten"
+          }
+        }
+      }
+    },
+    "Top Right": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Øverst til høyre"
+          }
+        }
+      }
+    },
+    "Middle Left": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Midten til venstre"
+          }
+        }
+      }
+    },
+    "Middle Centre": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Midten"
+          }
+        }
+      }
+    },
+    "Middle Right": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Midten til høyre"
+          }
+        }
+      }
+    },
+    "Bottom Left": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nederst til venstre"
+          }
+        }
+      }
+    },
+    "Bottom Centre": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nederst i midten"
+          }
+        }
+      }
+    },
+    "Bottom Right": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nederst til høyre"
+          }
+        }
+      }
+    },
+    "Add an app to the launcher": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Legg til en app i appoversikten"
+          }
+        }
+      }
+    },
+    "Tap + in the toolbar, then enter the app name and URL.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trykk på + i verktøylinjen, og skriv inn appnavnet og URL-en."
+          }
+        }
+      }
+    },
+    "Grid layout": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rutenettoppsett"
+          }
+        }
+      }
+    },
+    "Columns": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kolonner"
+          }
+        }
+      }
+    },
+    "Automatic": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatisk"
+          }
+        }
+      }
+    },
+    "2 columns": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2 kolonner"
+          }
+        }
+      }
+    },
+    "3 columns": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "3 kolonner"
+          }
+        }
+      }
+    },
+    "4 columns": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "4 kolonner"
+          }
+        }
+      }
+    },
+    "Automatic uses 2 columns on the folded display and 4 on the unfolded display. Rows grow and shrink with your apps.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatisk bruker 2 kolonner på den sammenfoldede skjermen og 4 på den utfoldede skjermen. Antall rader tilpasses appene dine."
+          }
+        }
+      }
+    },
+    "Each shortcut gets its own suggested colour. Edit an app to customise it; the gradient is generated automatically.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hver snarvei får sin egen foreslåtte farge. Rediger en app for å tilpasse den; fargeovergangen genereres automatisk."
+          }
+        }
+      }
+    },
+    "Shortcut colour": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Snarveifarge"
+          }
+        }
+      }
+    },
+    "Use suggested colour": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bruk foreslått farge"
+          }
+        }
+      }
+    },
+    "The card gradient and icon/text contrast are generated from this colour.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rutens fargeovergang og kontrasten for ikon og tekst beregnes ut fra denne fargen."
+          }
+        }
+      }
+    },
+    "Position %lld of %lld": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plass %1$lld av %2$lld"
+          }
+        }
+      }
+    },
+    "Tap + beside the title, then enter the app name and URL.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trykk på + ved siden av tittelen, og skriv deretter inn appnavnet og URL-en."
+          }
+        }
+      }
+    },
+    "Check this URL before saving.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kontroller URL-en før du lagrer."
+          }
+        }
+      }
+    },
+    "App URL, e.g. spotify://.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App-URL, f.eks. spotify://."
+          }
+        }
+      }
+    },
+    "Automatic colour": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatisk farge"
+          }
+        }
+      }
+    },
+    "Tap + at the bottom right, then enter the app name and URL.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trykk på + nederst til høyre, og skriv inn appnavnet og URL-en."
+          }
+        }
+      }
+    },
+    "Welcome to Quick Switch.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Velkommen til Quick Switch."
+          }
+        }
+      }
+    },
+    "Camera Control unavailable": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kamerakontroll er ikke tilgjengelig"
+          }
+        }
+      }
+    },
+    "Quick Switch requires an iPhone with Camera Control to launch from the hardware button. You can still open the app manually.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quick Switch krever en iPhone med Kamerakontroll for å starte fra den fysiske knappen. Du kan fortsatt åpne appen manuelt."
+          }
+        }
+      }
+    },
+    "Uses the camera while the launcher is active to receive hardware controls. No photos or video are saved.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bruker kameraet mens appvelgeren er aktiv for å motta maskinvarekontroller. Ingen bilder eller videoer lagres."
+          }
+        }
+      }
+    },
+    "Camera Control opens Quick Switch; tap Camera to launch Camera.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kamerakontroll åpner Quick Switch. Trykk på Kamera for å åpne Kamera."
+          }
+        }
+      }
+    },
+    "Press Camera Control to open Quick Switch, then tap Camera to launch the Camera app.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trykk på Kamerakontroll for å åpne Quick Switch, og trykk deretter på Kamera for å åpne Kamera-appen."
+          }
+        }
+      }
+    },
+    "Label (defaults to Camera)": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Etikett (standard: Kamera)"
+          }
+        }
+      }
+    },
+    "Unrecognised or unverified URL": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ukjent eller ubekreftet URL"
+          }
+        }
+      }
+    },
+    "Socials": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sosiale medier"
+          }
+        }
+      }
+    },
+    "Instagram": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instagram"
+          }
+        }
+      },
+      "shouldTranslate": false
+    },
+    "X": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "X"
+          }
+        }
+      },
+      "shouldTranslate": false
+    },
+    "In iOS Settings, go to Camera → Camera Control → Launch Camera, then select Quick Switch.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "I iOS-innstillinger går du til Kamera → Kamerakontroll → Start kamera, og velger Quick Switch."
+          }
+        }
+      }
+    },
+    "My Socials": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mine sosiale medier"
+          }
+        }
+      }
+    },
+    "Support me": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Støtt meg"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

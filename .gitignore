@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+
+# Xcode local settings and build outputs
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+.build/
+*.xcarchive
+*.ipa
+*.dSYM
+*.dSYM.zip
+*.ips
+
+# Local signing and credentials
+*.mobileprovision
+*.provisionprofile
+*.p12
+*.pfx
+*.cer
+*.certSigningRequest
+*.key
+*.pem
+.env
+.env.*

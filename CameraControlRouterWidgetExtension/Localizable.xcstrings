@@ -1,0 +1,36 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "Open Quick Switch": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Åpne Quick Switch"
+          }
+        }
+      }
+    },
+    "Launches Quick Switch from Camera Control.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Åpner Quick Switch fra Kamerakontroll."
+          }
+        }
+      }
+    },
+    "Shows Quick Switch status.": {
+      "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viser status for Quick Switch."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
