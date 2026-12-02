@@ -19,24 +19,49 @@ Unsigned release candidate for AltStore Classic.
 
 ## Install
 
-Download the IPA above and import it into AltStore Classic. Keep both extensions when signing. A free account needs three available App IDs and regular refreshes. Alternatively, build from Xcode:
+Hardware-button launching requires an iPhone with Camera Control. Tested on iPhone Duo; other Camera Control-equipped iPhones remain unverified.
 
-Requires an iPhone with Camera Control for hardware-button launching. Tested on iPhone Duo; other devices remain unverified.
+### AltStore Classic
+
+1. Download the unsigned `.ipa` above and import it into AltStore Classic.
+2. Keep both extensions when prompted. Quick Switch uses **three App IDs** (one for the app and one for each extension), but takes up **one active app slot**. Check **My Apps → View App IDs** if you're short on IDs.
+3. With a free Apple Account, signing and App IDs have seven-day expiry periods. To refresh signing before the app expires, connect to your computer running AltServer (same Wi-Fi or USB), then use **My Apps → Refresh All** in AltStore. Background refresh also needs to be able to reach AltServer. See [AltStore's App ID guide](https://faq.altstore.io/altstore-classic/app-ids) and [AltServer guide](https://faq.altstore.io/altstore-classic/altserver).
+
+If iOS says the developer is untrusted, open **Settings → General → VPN & Device Management** and follow the trust prompts for the Apple Account you used to sign the app. The menu name can vary by iOS version. See [AltStore's setup guide](https://faq.altstore.io/altstore-classic/how-to-install-altstore-macos) for Developer Mode and trust steps.
+
+### Build with Xcode
 
 1. Open `CameraControlRouter.xcodeproj` in Xcode 27.2.
 2. Select your development team for the app and both extensions.
 3. Build and run on your iPhone. Enable Developer Mode if prompted.
-4. In Settings → Camera → Camera Control → Launch Camera, select Quick Switch.
+
+### Set up Camera Control
+
+After either install method, go to **Settings → Camera → Camera Control** and select **Quick Switch** under **Launch Camera**. With the phone unlocked, click Camera Control to check that Quick Switch opens, then tap its Camera button to check that Apple's Camera opens.
 
 Tap + to add an app. Enter its name and URL, or choose a suggested URL. Hold a card to edit it. Unrecognised URLs are flagged but can still be saved.
 
 ## App launching
 
-Regular apps and personal Shortcuts open through URL schemes or web links. For a named Shortcut, use `shortcuts://run-shortcut?name=My%20Shortcut`. Known URLs are suggested locally; the community directory can refresh over Wi-Fi.
+Regular apps and personal Shortcuts open through URL schemes or web links. Known URLs are suggested locally; the community directory can refresh over Wi-Fi.
+
+### Run a personal Shortcut
+
+1. In Shortcuts, create a shortcut named **Toggle Torch** and add the **Set Flashlight** action with its mode set to **Toggle**.
+2. In Quick Switch, tap **+** and add a card with this URL: `shortcuts://run-shortcut?name=Toggle%20Torch`.
+3. Tap the card to run the shortcut.
+
+Use the exact shortcut name and encode spaces as `%20`. This runs through Apple's Shortcuts app and may bring it to the foreground.
+
+### Open Camera
 
 The Camera button uses a typed Objective-C bridge to the undocumented LaunchServices API to open Apple's Camera directly. This worked on Duo; ordinary `camera://` URLs did not. A personal Shortcut containing **Open App → Camera** is available as a fallback, but may briefly foreground Shortcuts.
 
 This is a sideloaded release candidate, not an App Store build. Private APIs may stop working after iOS updates. Hardware navigation is experimental and requires camera permission.
+
+## Report a bug
+
+[Open a GitHub issue](https://github.com/Zenon0707/quick-switch-releases/issues/new/choose) with your iPhone model, iOS and Quick Switch versions, install method, and steps to reproduce. If you're using iPhone Duo, tell us whether it happened folded, unfolded, or both.
 
 ## Development
 
