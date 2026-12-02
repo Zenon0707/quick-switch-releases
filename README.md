@@ -51,7 +51,7 @@ Regular apps and personal Shortcuts open through URL schemes or web links. Known
 2. In Quick Switch, tap **+** and add a card with this URL: `shortcuts://run-shortcut?name=Toggle%20Torch`.
 3. Tap the card to run the shortcut.
 
-Use the exact shortcut name and encode spaces as `%20`. This runs through Apple's Shortcuts app and may bring it to the foreground. See [Apple's Shortcut URL guide](https://support.apple.com/en-gb/guide/shortcuts/apd624386f42/10.0/ios/27).
+Use the exact shortcut name and encode spaces as `%20`. This runs through Apple's Shortcuts app and may bring it to the foreground.
 
 ### Open Camera
 
